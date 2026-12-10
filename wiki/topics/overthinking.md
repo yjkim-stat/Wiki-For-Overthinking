@@ -5,12 +5,13 @@
 When and why large reasoning models think more than a problem needs (or less than it needs) — the accuracy/efficiency tradeoff of reasoning length, test-time compute scaling, and methods to make a model stop, or keep going, at the right point.
 
 - **Slug**: `overthinking`
-- **Papers**: 479
+- **Papers**: 480
 - **Seminars**: 0
 - **Tracked keywords**: `overthinking`, `underthinking`, `over-thinking`, `under-thinking`, `reasoning length`, `test-time compute`, `test time scaling`, `inverse scaling`, `chain-of-thought length`, `thinking budget`, `reasoning-action dilemma`, `large reasoning model`, `adaptive compression`, `accuracy-efficiency tradeoff`, `reasoning effort`, `thinking effort`, `reasoning budget`, `token budget`, `reasoning token`, `shared budget`, `resource-rational`, `compute-optimal`, `cost-bounded`, `early stopping`, `early exit`, `efficient reasoning`, `reasoning efficiency`, `parallel reasoning`, `test-time depth`, `token pricing`, `concise reasoning`, `adaptive reasoning`, `adaptive thinking`, `thinking model`, `reasoning trace`, `activation steering`, `steering vector`, `representation engineering`, `representation steering`, `inference-time intervention`, `test-time intervention`, `latent steering`, `logit bias`, `contrastive decoding`, `sparse autoencoder`, `attention temperature`, `linear probe`, `decoding intervention`, `reasoning control`, `controllable reasoning`
 
 ## Most recent papers
 
+- [NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge](../../archive/papers/2026/arxiv-2612-14117/summary.md) (2026-12-09)
 - [Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models](../../archive/papers/2026/arxiv-2611-40077/summary.md) (2026-12-01)
 - [Adaptive Entropy-Sparing for Efficient Reasoning](../../archive/papers/2026/arxiv-2611-11901/summary.md) (2026-11-09)
 - [Routes of Reasoning: Reading and Reshaping Test-Time Compute in MoE Models](../../archive/papers/2026/arxiv-2611-05919/summary.md) (2026-11-04)
@@ -38,8 +39,6 @@ When and why large reasoning models think more than a problem needs (or less tha
   - Measures whether reasoning models spend tokens on the same items humans spend time on, using a forced-choice abductive task where item difficulty cannot be read off formal structure, and finds a significant per-item correlation in all eight models tested.
 - [Evaluating the Semantic Specificity of Representation Steering in Language Models](../../archive/papers/2026/arxiv-2608-29431/summary.md) (2026-09-01)
   - Applying a late-layer steering vector to model families where a language model is already competent (Cross-Rule Transfer) reveals that a steering intervention which appears to perfectly fix contradiction blindness is functionally equivalent to a constant logit bias toward the target label, collapsing entailment accuracy from 99.6% to 40.4% rather than repairing a reasoning circuit.
-- [SABER: Stability-Aware Early Exit for LLM Reasoning via Adversarial Branch Probing](../../archive/papers/2026/arxiv-2608-27963/summary.md) (2026-08-31)
-  - SABER is a training-free early-exit method that, at each "Wait" token, branches the reasoning prefix into a neutral and an adversarial probe, and stops when the two branches agree in answer and in confidence.
 
 <!-- auto:end -->
 

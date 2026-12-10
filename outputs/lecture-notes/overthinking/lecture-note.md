@@ -2,14 +2,14 @@
 
 _Lecture note assembled from the research archive_
 
-> Generated on 2026-12-10 from 479 archived source(s).
+> Generated on 2026-12-11 from 480 archived source(s).
 > Regenerated on every render — put your own material in a separate file.
 
 ## Scope
 
 When and why large reasoning models think more than a problem needs (or less than it needs) — the accuracy/efficiency tradeoff of reasoning length, test-time compute scaling, and methods to make a model stop, or keep going, at the right point.
 
-Built from 479 paper(s) and 0 recording(s) spanning 2024-01-01 to 2026-12-01. 458 of the papers have been read in full.
+Built from 480 paper(s) and 0 recording(s) spanning 2024-01-01 to 2026-12-09. 458 of the papers have been read in full.
 
 Tracked terms: `overthinking`, `underthinking`, `over-thinking`, `under-thinking`, `reasoning length`, `test-time compute`, `test time scaling`, `inverse scaling`, `chain-of-thought length`, `thinking budget`, `reasoning-action dilemma`, `large reasoning model`, `adaptive compression`, `accuracy-efficiency tradeoff`, `reasoning effort`, `thinking effort`, `reasoning budget`, `token budget`, `reasoning token`, `shared budget`, `resource-rational`, `compute-optimal`, `cost-bounded`, `early stopping`, `early exit`, `efficient reasoning`, `reasoning efficiency`, `parallel reasoning`, `test-time depth`, `token pricing`, `concise reasoning`, `adaptive reasoning`, `adaptive thinking`, `thinking model`, `reasoning trace`, `activation steering`, `steering vector`, `representation engineering`, `representation steering`, `inference-time intervention`, `test-time intervention`, `latent steering`, `logit bias`, `contrastive decoding`, `sparse autoencoder`, `attention temperature`, `linear probe`, `decoding intervention`, `reasoning control`, `controllable reasoning`.
 
@@ -21,6 +21,7 @@ Tracked terms: `overthinking`, `underthinking`, `over-thinking`, `under-thinking
 
 ### 2026
 
+- **NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge** _(not yet summarized)_
 - **Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models** _(not yet summarized)_
 - **Adaptive Entropy-Sparing for Efficient Reasoning** _(not yet summarized)_
 - **Routes of Reasoning: Reading and Reshaping Test-Time Compute in MoE Models** _(not yet summarized)_
@@ -32,8 +33,7 @@ Tracked terms: `overthinking`, `underthinking`, `over-thinking`, `under-thinking
 - **DoubtLess: Training-Free Contrastive Decoding for Efficient Reasoning** _(not yet summarized)_
 - **Efficiently Learning To Reason or Not to Reason: Root-token Policy Optimization for Adaptive Thinking** — Root-token Policy Optimization (RPO) reframes adaptive thinking/non-thinking gating as a branching decision at a single root token (the newline choice right after <think>) and trains only that one token's probability with group-relative RL, cutting GRPO training compute to ~2% of a comparable adaptive-reasoning method while improving the accuracy-vs-thinking-rate tradeoff across model families.
 - **Constructing Pareto Frontiers of Optimal Reasoning Termination Methods for Overthinking in Reasoning Models** _(not yet summarized)_
-- **Nullify: Null-Space Activation Steering for Training-Free LLM Unlearning** _(not yet summarized)_
-- _...and 361 more._
+- _...and 362 more._
 
 ### 2025
 
@@ -716,3 +716,4 @@ Drawn from the limitations each paper states about itself, so this is what the f
 477. Shengjie Wang, Mohsen Fayyaz, Nanyun Peng. *Routes of Reasoning: Reading and Reshaping Test-Time Compute in MoE Models*. cs.AI. 2026 <https://arxiv.org/abs/2611.05919>
 478. Cong Jiang, Xiaofeng Zhang, Tom Ko et al.. *Adaptive Entropy-Sparing for Efficient Reasoning*. cs.CL. 2026 <https://arxiv.org/abs/2611.11901>
 479. Md Jueal Mia, M. Hadi Amini. *Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models*. cs.CL. 2026 <https://arxiv.org/abs/2611.40077>
+480. Beining Wu, Jun Huang, Liang Dong. *NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge*. cs.NI. 2026 <https://arxiv.org/abs/2612.14117>
