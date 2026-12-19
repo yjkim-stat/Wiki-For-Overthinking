@@ -2,11 +2,12 @@
 
 # Archive
 
-- Papers: 483 (461 summarized)
+- Papers: 486 (461 summarized)
 - Seminars: 0
 
 ## Recent digests
 
+- [2026-12-20](daily/2026-12-20.md)
 - [2026-12-19](daily/2026-12-19.md)
 - [2026-12-18](daily/2026-12-18.md)
 - [2026-12-17](daily/2026-12-17.md)
@@ -36,8 +37,7 @@
 - [2026-11-23](daily/2026-11-23.md)
 - [2026-11-22](daily/2026-11-22.md)
 - [2026-11-21](daily/2026-11-21.md)
-- [2026-11-20](daily/2026-11-20.md)
 
 ## Topics
 
-- **Overthinking** (`overthinking`) — 480 paper(s)
+- **Overthinking** (`overthinking`) — 483 paper(s)

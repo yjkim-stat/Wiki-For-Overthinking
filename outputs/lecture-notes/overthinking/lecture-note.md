@@ -2,14 +2,14 @@
 
 _Lecture note assembled from the research archive_
 
-> Generated on 2026-12-19 from 480 archived source(s).
+> Generated on 2026-12-20 from 483 archived source(s).
 > Regenerated on every render — put your own material in a separate file.
 
 ## Scope
 
 When and why large reasoning models think more than a problem needs (or less than it needs) — the accuracy/efficiency tradeoff of reasoning length, test-time compute scaling, and methods to make a model stop, or keep going, at the right point.
 
-Built from 480 paper(s) and 0 recording(s) spanning 2024-01-01 to 2026-12-09. 458 of the papers have been read in full.
+Built from 483 paper(s) and 0 recording(s) spanning 2024-01-01 to 2026-12-17. 458 of the papers have been read in full.
 
 Tracked terms: `overthinking`, `underthinking`, `over-thinking`, `under-thinking`, `reasoning length`, `test-time compute`, `test time scaling`, `inverse scaling`, `chain-of-thought length`, `thinking budget`, `reasoning-action dilemma`, `large reasoning model`, `adaptive compression`, `accuracy-efficiency tradeoff`, `reasoning effort`, `thinking effort`, `reasoning budget`, `token budget`, `reasoning token`, `shared budget`, `resource-rational`, `compute-optimal`, `cost-bounded`, `early stopping`, `early exit`, `efficient reasoning`, `reasoning efficiency`, `parallel reasoning`, `test-time depth`, `token pricing`, `concise reasoning`, `adaptive reasoning`, `adaptive thinking`, `thinking model`, `reasoning trace`, `activation steering`, `steering vector`, `representation engineering`, `representation steering`, `inference-time intervention`, `test-time intervention`, `latent steering`, `logit bias`, `contrastive decoding`, `sparse autoencoder`, `attention temperature`, `linear probe`, `decoding intervention`, `reasoning control`, `controllable reasoning`.
 
@@ -21,6 +21,9 @@ Tracked terms: `overthinking`, `underthinking`, `over-thinking`, `under-thinking
 
 ### 2026
 
+- **Joint Routing and Reasoning-Budget Optimization for Heterogeneous LLM Services** _(not yet summarized)_
+- **Pareto Frontier of LLM Test-Time Compute: Adaptive Rollouts and Voting Under Token Budgets** _(not yet summarized)_
+- **One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering** _(not yet summarized)_
 - **NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge** _(not yet summarized)_
 - **Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models** _(not yet summarized)_
 - **Adaptive Entropy-Sparing for Efficient Reasoning** _(not yet summarized)_
@@ -30,10 +33,7 @@ Tracked terms: `overthinking`, `underthinking`, `over-thinking`, `under-thinking
 - **CALM: Consistency-Aware Logit Masking in Decoding Space for Mitigating Overthinking of Large Reasoning Models** _(not yet summarized)_
 - **Steering Vectors for Competing Ethical Frameworks Are Interchangeable: A Competing-Target Test for Activation Steering** _(not yet summarized)_
 - **To Reason but Not to Stop: Understanding and Recovering Pruned Large Reasoning Models** _(not yet summarized)_
-- **DoubtLess: Training-Free Contrastive Decoding for Efficient Reasoning** _(not yet summarized)_
-- **Efficiently Learning To Reason or Not to Reason: Root-token Policy Optimization for Adaptive Thinking** — Root-token Policy Optimization (RPO) reframes adaptive thinking/non-thinking gating as a branching decision at a single root token (the newline choice right after <think>) and trains only that one token's probability with group-relative RL, cutting GRPO training compute to ~2% of a comparable adaptive-reasoning method while improving the accuracy-vs-thinking-rate tradeoff across model families.
-- **Constructing Pareto Frontiers of Optimal Reasoning Termination Methods for Overthinking in Reasoning Models** _(not yet summarized)_
-- _...and 362 more._
+- _...and 365 more._
 
 ### 2025
 
@@ -717,3 +717,6 @@ Drawn from the limitations each paper states about itself, so this is what the f
 478. Cong Jiang, Xiaofeng Zhang, Tom Ko et al.. *Adaptive Entropy-Sparing for Efficient Reasoning*. cs.CL. 2026 <https://arxiv.org/abs/2611.11901>
 479. Md Jueal Mia, M. Hadi Amini. *Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models*. cs.CL. 2026 <https://arxiv.org/abs/2611.40077>
 480. Beining Wu, Jun Huang, Liang Dong. *NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge*. cs.NI. 2026 <https://arxiv.org/abs/2612.14117>
+481. Shuhe Wang, Yulia Otmakhova, Jey Han Lau et al.. *One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering*. cs.CL. 2026 <https://arxiv.org/abs/2612.20485>
+482. Zhenyu Wang, Xiaozhi Zhu, Yifan Hu. *Pareto Frontier of LLM Test-Time Compute: Adaptive Rollouts and Voting Under Token Budgets*. cs.PF. 2026 <https://arxiv.org/abs/2612.23018>
+483. Emre Ozbas, Melih Bastopcu. *Joint Routing and Reasoning-Budget Optimization for Heterogeneous LLM Services*. cs.NI. 2026 <https://arxiv.org/abs/2612.25546>
