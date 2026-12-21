@@ -2,7 +2,7 @@
 
 _Lecture note assembled from the research archive_
 
-> Generated on 2026-12-21 from 483 archived source(s).
+> Generated on 2026-12-22 from 483 archived source(s).
 > Regenerated on every render — put your own material in a separate file.
 
 ## Scope
