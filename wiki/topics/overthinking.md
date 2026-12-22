@@ -5,12 +5,13 @@
 When and why large reasoning models think more than a problem needs (or less than it needs) — the accuracy/efficiency tradeoff of reasoning length, test-time compute scaling, and methods to make a model stop, or keep going, at the right point.
 
 - **Slug**: `overthinking`
-- **Papers**: 483
+- **Papers**: 484
 - **Seminars**: 0
 - **Tracked keywords**: `overthinking`, `underthinking`, `over-thinking`, `under-thinking`, `reasoning length`, `test-time compute`, `test time scaling`, `inverse scaling`, `chain-of-thought length`, `thinking budget`, `reasoning-action dilemma`, `large reasoning model`, `adaptive compression`, `accuracy-efficiency tradeoff`, `reasoning effort`, `thinking effort`, `reasoning budget`, `token budget`, `reasoning token`, `shared budget`, `resource-rational`, `compute-optimal`, `cost-bounded`, `early stopping`, `early exit`, `efficient reasoning`, `reasoning efficiency`, `parallel reasoning`, `test-time depth`, `token pricing`, `concise reasoning`, `adaptive reasoning`, `adaptive thinking`, `thinking model`, `reasoning trace`, `activation steering`, `steering vector`, `representation engineering`, `representation steering`, `inference-time intervention`, `test-time intervention`, `latent steering`, `logit bias`, `contrastive decoding`, `sparse autoencoder`, `attention temperature`, `linear probe`, `decoding intervention`, `reasoning control`, `controllable reasoning`
 
 ## Most recent papers
 
+- [PAP-ACE: Intra-Round Early Stopping for Token-Efficient Reasoning in Search Agents](../../archive/papers/2026/arxiv-2612-35059/summary.md) (2026-12-21)
 - [Joint Routing and Reasoning-Budget Optimization for Heterogeneous LLM Services](../../archive/papers/2026/arxiv-2612-25546/summary.md) (2026-12-17)
 - [Pareto Frontier of LLM Test-Time Compute: Adaptive Rollouts and Voting Under Token Budgets](../../archive/papers/2026/arxiv-2612-23018/summary.md) (2026-12-16)
 - [One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering](../../archive/papers/2026/arxiv-2612-20485/summary.md) (2026-12-15)
@@ -36,7 +37,6 @@ When and why large reasoning models think more than a problem needs (or less tha
 - [Efficient Reasoning Exploration via State-Conditioned Latent Steering with Progress Guidance](../../archive/papers/2026/arxiv-2609-24066/summary.md) (2026-09-21)
 - [Rewarding Efficient Reasoning Improves Abstention on Underspecified Tasks in Reasoning Models](../../archive/papers/2026/arxiv-2609-20846/summary.md) (2026-09-21)
 - [When Does Reasoning Help in Machine Translation? A Hierarchical Analysis of LRM Reasoning Traces](../../archive/papers/2026/arxiv-2609-21247/summary.md) (2026-09-21)
-- [OBC-Prune: Outcome-Based Calibration for Large Reasoning Model Pruning](../../archive/papers/2026/arxiv-2609-17890/summary.md) (2026-09-17)
 
 <!-- auto:end -->
 
